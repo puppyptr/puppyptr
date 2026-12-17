@@ -23,7 +23,7 @@ Makefile        ░░░░░░░░░░ 0.68%
 - Most Starred Repo: bpScript (2)
 - Avg commits per repo: 1.4
 ```
-_Last updated 2026-12-16 13:52:57 UTC_
+_Last updated 2026-12-17 09:07:57 UTC_
 
 **fun fact:**  
 im attempting to learn rust... i kinda suck at it
